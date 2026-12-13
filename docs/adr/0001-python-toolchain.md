@@ -17,7 +17,7 @@ This ADR covers the language the benchmark is written in. The language of the co
 - **ty** checks types, configured in `ty.toml`.
 - **pytest** runs the tests.
 - **Git hooks** are tracked shell scripts in `.githooks/`, enabled by `make hooks`, which sets `core.hooksPath`. No hook manager is installed.
-- **`make check`** runs everything CI runs. CI calls `make check` and nothing else.
+- **`make check`** runs everything CI runs. CI installs the locked dependencies with `make sync`, then calls `make check`.
 - **CI** uses `actions/checkout` and `astral-sh/setup-uv`, both pinned by commit SHA.
 - The commit subject rule is checked by `scripts/check_commit_msg.py`, standard library only.
 
