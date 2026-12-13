@@ -12,7 +12,7 @@ How far can an automated reviewer be trusted on code written by junior developer
 
 ## The idea
 
-The skill follows the find, prove, fix pattern described in the Claude cookbook's [PR review crew](https://platform.claude.com/cookbook/claude-agent-sdk-pr-review-crew-pr-review-crew). One agent lists doubts. A second writes a test per finding. Plain code, not a model, runs each test on the PR and on the base commit, and keeps a finding only if the test fails on the PR and passes on base.
+The skill follows the find, prove, fix pattern described in the Claude cookbook's [PR review crew](https://platform.claude.com/cookbook/claude-agent-sdk-pr-review-crew-pr-review-crew). One agent lists doubts. A second writes a test per finding. Plain code, not a model, runs each test on the PR and on the base commit, and keeps a finding only if the results prove it. For a regression, that means the test fails on the PR and passes on base. The cookbook has separate rules for bugs in new code and for broken promises.
 
 The benchmark will report how well that works: bugs found, false findings, cost, and time, per combination of skill, agent harness, and model.
 
