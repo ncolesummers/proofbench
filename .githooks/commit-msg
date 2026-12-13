@@ -1,0 +1,2 @@
+#!/bin/sh
+exec uv run --locked python scripts/check_commit_msg.py "$1"

@@ -1,0 +1,5 @@
+[environment]
+extra-paths = ["scripts"]
+
+[terminal]
+error-on-warning = true

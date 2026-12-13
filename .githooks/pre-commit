@@ -1,0 +1,3 @@
+#!/bin/sh
+# Fast gates only. The full set runs before a push.
+exec make fmt-check lint docs-check

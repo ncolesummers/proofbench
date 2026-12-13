@@ -1,0 +1,20 @@
+[project]
+name = "proofbench"
+version = "0.1.0"
+description = "A benchmark for AI code review, and the PR review skill it measures"
+readme = "README.md"
+authors = [{ name = "Nate Summers" }]
+requires-python = ">=3.13"
+dependencies = ["inspect-ai>=0.3.297"]
+
+[dependency-groups]
+dev = ["pytest>=9.2.0", "ruff>=0.17.7", "ty>=1.4.0"]
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["scripts"]
+addopts = "--strict-markers --strict-config"

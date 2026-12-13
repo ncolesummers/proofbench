@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+dist/
+.DS_Store
+
+# Secrets. Keys come from the environment, never from a tracked file.
+.env
+.env.*
+
+# Inspect eval logs can hold task content and model output.
+/logs/
+
+# The private task set never enters this repository.
+/private/
